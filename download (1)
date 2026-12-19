@@ -1,0 +1,46 @@
+# Datasets, encoded features and experiment outputs
+/data/
+/MNIST/
+/FashionMNIST/
+/feature_cache*/
+/runs/
+/checkpoints/
+/logs/
+/results/
+/outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.log
+*.csv
+*_param_stats.json
+
+# Python and local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Manuscripts and archives
+*.pdf
+*.pptx
+*.zip
+*.tar
+*.tar.gz
